@@ -1,0 +1,22 @@
+# Python
+venv/
+env/
+__pycache__/
+*.pyc
+*.pyo
+
+# Data & Models
+data/
+models/
+*.csv
+*.pt
+*.pth
+*.h5
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db

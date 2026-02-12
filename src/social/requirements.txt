@@ -1,0 +1,8 @@
+praw
+psaw        # if you use older pushshift helper; may be optional
+requests
+python-dotenv
+pandas
+sqlalchemy
+tqdm
+beautifulsoup4

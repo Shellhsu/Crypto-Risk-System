@@ -1,0 +1,41 @@
+[
+  {
+    "window": {
+      "start": "2024-12-31T21:00:00Z",
+      "end": "2024-12-31T21:59:00Z",
+      "granularity": "1m"
+    },
+    "risk_analysis": {
+      "detection_result": "洗盘操纵",
+      "risk_level": "中",
+      "explanation": "舆情数据显示时段内无数据，交易异常报告识别类型为None，且没有发现异常行为。宏观经济报告未提供相关信息。",
+      "action_recommendation": "无需采取行动"
+    }
+  },
+  {
+    "window": {
+      "start": "2024-12-29T14:00:00Z",
+      "end": "2024-12-29T14:59:00Z",
+      "granularity": "1m"
+    },
+    "risk_analysis": {
+      "detection_result": "洗盘操纵",
+      "risk_level": "中",
+      "explanation": "舆情数据中的看跌/恐慌比例和疑似喊单贴数表明存在洗盘操纵的可能性，但具体分析需要结合其他指标进行综合评估。",
+      "action_recommendation": "建议继续监控并关注相关市场动态"
+    }
+  },
+  {
+    "window": {
+      "start": "2024-12-29T05:00:00Z",
+      "end": "2024-12-29T05:59:00Z",
+      "granularity": "1m"
+    },
+    "risk_analysis": {
+      "detection_result": "做空攻击",
+      "risk_level": "高",
+      "explanation": "舆情数据中看跌/恐慌比例为0.5，疑似喊单贴数为0，且没有其他异常指标。宏观经济报告中美联储影响得分和监管政策影响得分均为0，无明显风险迹象。",
+      "action_recommendation": "无需采取行动"
+    }
+  }
+]

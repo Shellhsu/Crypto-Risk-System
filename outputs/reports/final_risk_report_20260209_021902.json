@@ -1,0 +1,613 @@
+[
+  {
+    "window": {
+      "start": "2024-12-29T00:00:00Z",
+      "end": "2024-12-29T00:59:00Z",
+      "granularity": "1m"
+    },
+    "risk_analysis": {
+      "detection_result": "洗盘操纵",
+      "risk_level": "中",
+      "explanation": "舆情数据显示时段内无数据，交易异常报告未发现异常行为；宏观经济报告表明美联储影响和监管政策均无明显变化。综合来看，存在洗盘操纵的风险。",
+      "action_recommendation": "建议继续监控市场动态，关注宏观经济政策的变动情况"
+    }
+  },
+  {
+    "window": {
+      "start": "2024-12-29T01:00:00Z",
+      "end": "2024-12-29T01:59:00Z",
+      "granularity": "1m"
+    },
+    "risk_analysis": {
+      "detection_result": "洗盘操纵",
+      "risk_level": "中",
+      "explanation": "舆情数据中的看跌/恐慌比例和疑似喊单贴数表明存在洗盘操纵的风险，而交易异常报告中的操作映射为'Normal_Trading'且置信区间为0.5，说明该行为是正常交易。",
+      "action_recommendation": "建议加强市场监测，避免进一步的洗盘操纵。"
+    }
+  },
+  {
+    "window": {
+      "start": "2024-12-29T02:00:00Z",
+      "end": "2024-12-29T02:59:00Z",
+      "granularity": "1m"
+    },
+    "risk_analysis": {
+      "detection_result": "洗盘操纵",
+      "risk_level": "中",
+      "explanation": "舆情数据和交易异常报告均显示时段内无数据，且疑似喊单贴数为0，表明没有明显的洗盘行为。然而，微观指标如成交量、价格敏感度等可能仍存在洗盘风险。",
+      "action_recommendation": "建议继续关注宏观经济报告和市场动态，必要时进行进一步的监控和分析"
+    }
+  },
+  {
+    "window": {
+      "start": "2024-12-29T03:00:00Z",
+      "end": "2024-12-29T03:59:00Z",
+      "granularity": "1m"
+    },
+    "risk_analysis": {
+      "detection_result": "洗盘操纵",
+      "risk_level": "中",
+      "explanation": "舆情数据中的看涨比例为0.5，表明市场情绪较为乐观。然而，舆情摘要指出无数据，因此无法直接判断是否为洗盘操纵。",
+      "action_recommendation": "需要进一步分析和监控市场动态，以确定是否存在洗盘操纵的可能性"
+    }
+  },
+  {
+    "window": {
+      "start": "2024-12-29T04:00:00Z",
+      "end": "2024-12-29T04:59:00Z",
+      "granularity": "1m"
+    },
+    "risk_analysis": {
+      "detection_result": "洗盘操纵",
+      "risk_level": "中",
+      "explanation": "舆情数据显示时段内无数据，交易异常报告检测到疑似喊单贴数为0，且没有发现其他异常行为。宏观经济报告未提供任何关于洗盘操纵的信息。",
+      "action_recommendation": "继续关注市场动态，必要时进行进一步的调查和分析"
+    }
+  },
+  {
+    "window": {
+      "start": "2024-12-29T05:00:00Z",
+      "end": "2024-12-29T05:59:00Z",
+      "granularity": "1m"
+    },
+    "risk_analysis": {
+      "detection_result": "洗盘操纵",
+      "risk_level": "中",
+      "explanation": "舆情数据中的看跌/恐慌比例为0.5，疑似喊单贴数为0，且没有其他异常指标。交易异常报告的识别类型为None，操作映射为'Normal_Trading'，置信区间为None。",
+      "action_recommendation": "建议继续监控市场动态，关注舆情数据和宏观经济报告以获取更多信息"
+    }
+  },
+  {
+    "window": {
+      "start": "2024-12-29T06:00:00Z",
+      "end": "2024-12-29T06:59:00Z",
+      "granularity": "1m"
+    },
+    "risk_analysis": {
+      "detection_result": "洗盘操纵",
+      "risk_level": "中",
+      "explanation": "舆情摘要显示时段内无数据，交易异常报告识别类型为None，且没有发现明显的异常行为。然而，宏观经济报告显示美联储影响得分和监管政策影响得分均为0，这可能表明存在洗盘操纵的风险。",
+      "action_recommendation": "需要进一步调查和分析，以确定是否存在洗盘操纵的潜在风险，并采取适当的措施进行防范"
+    }
+  },
+  {
+    "window": {
+      "start": "2024-12-29T07:00:00Z",
+      "end": "2024-12-29T07:59:00Z",
+      "granularity": "1m"
+    },
+    "risk_analysis": {
+      "detection_result": "洗盘操纵",
+      "risk_level": "中",
+      "explanation": "舆情数据中的看涨比例为0.5，疑似喊单贴数为0，且没有其他异常指标，因此认为存在洗盘操纵的风险。",
+      "action_recommendation": "建议继续关注市场动态，必要时可寻求专业机构的协助进行进一步分析和处置"
+    }
+  },
+  {
+    "window": {
+      "start": "2024-12-29T08:00:00Z",
+      "end": "2024-12-29T08:59:00Z",
+      "granularity": "1m"
+    },
+    "risk_analysis": {
+      "detection_result": "洗盘操纵",
+      "risk_level": "中",
+      "explanation": "舆情数据和交易异常报告均显示时段内无数据，且疑似喊单贴数为0，表明没有明显的洗盘行为。然而，宏观经济报告未提供任何关于洗盘的证据。",
+      "action_recommendation": "建议继续关注宏观经济报告，以获取更多关于洗盘操纵的信息"
+    }
+  },
+  {
+    "window": {
+      "start": "2024-12-29T09:00:00Z",
+      "end": "2024-12-29T09:59:00Z",
+      "granularity": "1m"
+    },
+    "risk_analysis": {
+      "detection_result": "洗盘操纵",
+      "risk_level": "中",
+      "explanation": "舆情数据和交易异常报告显示时段内存在洗盘操纵行为，疑似喊单贴数为0。",
+      "action_recommendation": "建议进行进一步的监控、分析和调查以确认是否存在洗盘操纵行为，并采取适当的处置措施。"
+    }
+  },
+  {
+    "window": {
+      "start": "2024-12-29T10:00:00Z",
+      "end": "2024-12-29T10:59:00Z",
+      "granularity": "1m"
+    },
+    "risk_analysis": {
+      "detection_result": "洗盘操纵",
+      "risk_level": "中",
+      "explanation": "舆情数据显示时段内无数据，交易异常报告检测到疑似喊单贴数为0，且没有发现其他异常行为。宏观经济报告未提及任何洗盘操纵的信息。",
+      "action_recommendation": "无需采取行动"
+    }
+  },
+  {
+    "window": {
+      "start": "2024-12-29T11:00:00Z",
+      "end": "2024-12-29T11:59:00Z",
+      "granularity": "1m"
+    },
+    "risk_analysis": {
+      "detection_result": "洗盘操纵",
+      "risk_level": "中",
+      "explanation": "舆情数据显示时段内无数据，交易异常报告（LightGBM检测）识别出疑似喊单贴数为0，且操作映射为'Normal_Trading'，表明存在洗盘操纵风险。",
+      "action_recommendation": "建议对市场进行监控和分析，避免过度投机或频繁抛售，必要时可寻求专业机构的指导。"
+    }
+  },
+  {
+    "window": {
+      "start": "2024-12-29T12:00:00Z",
+      "end": "2024-12-29T12:59:00Z",
+      "granularity": "1m"
+    },
+    "risk_analysis": {
+      "detection_result": "洗盘操纵",
+      "risk_level": "中",
+      "explanation": "舆情数据显示时段内无数据，交易异常报告（LightGBM检测）识别出疑似喊单贴数为0，且微指标显示价格波动率较高，可能表明存在洗盘操纵风险。然而，由于缺乏具体的数据和分析，无法给出更准确的风险评估。",
+      "action_recommendation": "建议继续监控并进行进一步的市场调查以确认是否存在洗盘操纵行为"
+    }
+  },
+  {
+    "window": {
+      "start": "2024-12-29T14:00:00Z",
+      "end": "2024-12-29T14:59:00Z",
+      "granularity": "1m"
+    },
+    "risk_analysis": {
+      "detection_result": "洗盘操纵",
+      "risk_level": "中",
+      "explanation": "舆情数据和交易异常报告显示时段内存在洗盘操纵的风险，疑似喊单贴数为0，且没有发现其他异常行为。",
+      "action_recommendation": "建议对市场进行监控，并采取相应的风险控制措施"
+    }
+  },
+  {
+    "window": {
+      "start": "2024-12-29T18:00:00Z",
+      "end": "2024-12-29T18:59:00Z",
+      "granularity": "1m"
+    },
+    "risk_analysis": {
+      "detection_result": "洗盘操纵",
+      "risk_level": "中",
+      "explanation": "舆情数据显示时段内无数据，且交易异常报告未发现任何异常行为。宏观经济报告显示美联储影响和监管政策影响均为0，但无法确定是否为洗盘操纵。",
+      "action_recommendation": "建议继续监控市场动态，必要时进行进一步分析"
+    }
+  },
+  {
+    "window": {
+      "start": "2024-12-29T19:00:00Z",
+      "end": "2024-12-29T19:59:00Z",
+      "granularity": "1m"
+    },
+    "risk_analysis": {
+      "detection_result": "洗盘操纵",
+      "risk_level": "中",
+      "explanation": "舆情数据中的看跌/恐慌比例为0.5，疑似喊单贴数为0，且无交易异常报告。宏观经济报告的美联储影响得分和监管政策影响得分均为0，但宏观建议为'数据缺失'，因此无法确定是否存在洗盘操纵。",
+      "action_recommendation": "继续关注舆情数据、交易异常报告等多维数据，必要时进行进一步分析或采取相应措施"
+    }
+  },
+  {
+    "window": {
+      "start": "2024-12-29T21:00:00Z",
+      "end": "2024-12-29T21:59:00Z",
+      "granularity": "1m"
+    },
+    "risk_analysis": {
+      "detection_result": "洗盘操纵",
+      "risk_level": "中",
+      "explanation": "舆情数据中的看涨比例为0.5，表明市场情绪较为稳定，且无异常交易报告。然而，微观指标如成交量、价格波动等显示有潜在的异常行为。",
+      "action_recommendation": "建议继续监控市场动态，必要时可寻求专业机构的意见"
+    }
+  },
+  {
+    "window": {
+      "start": "2024-12-29T22:00:00Z",
+      "end": "2024-12-29T22:59:00Z",
+      "granularity": "1m"
+    },
+    "risk_analysis": {
+      "detection_result": "洗盘操纵",
+      "risk_level": "中",
+      "explanation": "舆情摘要显示时段内无数据，且舆情摘要中的看涨比例为0.5，疑似喊单贴数为0。结合行情数据和交易异常报告的分析，认为存在洗盘操纵的风险行为。",
+      "action_recommendation": "建议加强数据分析和监控，避免类似风险行为"
+    }
+  },
+  {
+    "window": {
+      "start": "2024-12-30T01:00:00Z",
+      "end": "2024-12-30T01:59:00Z",
+      "granularity": "1m"
+    },
+    "risk_analysis": {
+      "detection_result": "洗盘操纵",
+      "risk_level": "高",
+      "explanation": "舆情数据中的看跌/恐慌比例为0.5，疑似喊单贴数为0，且没有其他异常指标。宏观经济报告中无美联储影响、监管政策和宏观建议。",
+      "action_recommendation": "继续监控并分析其他可能的操纵行为"
+    }
+  },
+  {
+    "window": {
+      "start": "2024-12-30T03:00:00Z",
+      "end": "2024-12-30T03:59:00Z",
+      "granularity": "1m"
+    },
+    "risk_analysis": {
+      "detection_result": "洗盘操纵",
+      "risk_level": "中",
+      "explanation": "舆情数据显示时段内无数据，交易异常报告检测到疑似喊单贴数为0，但没有发现其他异常行为。宏观经济报告未提供洗盘操纵的信息。",
+      "action_recommendation": "继续监控并分析其他可能的洗盘操纵风险"
+    }
+  },
+  {
+    "window": {
+      "start": "2024-12-30T06:00:00Z",
+      "end": "2024-12-30T06:59:00Z",
+      "granularity": "1m"
+    },
+    "risk_analysis": {
+      "detection_result": "洗盘操纵",
+      "risk_level": "中",
+      "explanation": "舆情数据中的看跌/恐慌比例为0.5，疑似喊单贴数为0，且没有其他异常指标。交易异常报告的识别类型为None，操作映射为'Normal_Trading'，但没有发现任何异常行为。",
+      "action_recommendation": "继续监控并分析其他可能的风险因素"
+    }
+  },
+  {
+    "window": {
+      "start": "2024-12-30T07:00:00Z",
+      "end": "2024-12-30T07:59:00Z",
+      "granularity": "1m"
+    },
+    "risk_analysis": {
+      "detection_result": "洗盘操纵",
+      "risk_level": "中",
+      "explanation": "舆情数据显示时段内无数据，交易异常报告检测到疑似喊单贴数为0，且没有发现其他异常行为。宏观经济报告未提供洗盘操纵的证据。",
+      "action_recommendation": "继续监控并分析其他可能的风险行为"
+    }
+  },
+  {
+    "window": {
+      "start": "2024-12-30T08:00:00Z",
+      "end": "2024-12-30T08:59:00Z",
+      "granularity": "1m"
+    },
+    "risk_analysis": {
+      "detection_result": "洗盘操纵",
+      "risk_level": "中",
+      "explanation": "舆情数据中的看涨比例为0.5，表明市场处于看涨趋势，而舆情摘要中的无数据说明没有看到任何异常交易行为。然而，微观指标如成交量、价格波动等显示存在操作风险。",
+      "action_recommendation": "建议继续关注市场动态，避免盲目操作"
+    }
+  },
+  {
+    "window": {
+      "start": "2024-12-30T09:00:00Z",
+      "end": "2024-12-30T09:59:00Z",
+      "granularity": "1m"
+    },
+    "risk_analysis": {
+      "detection_result": "洗盘操纵",
+      "risk_level": "中",
+      "explanation": "舆情数据和交易异常报告均显示时段内无数据，且疑似喊单贴数为0，表明没有明显的洗盘操纵行为。然而，宏观经济报告指出美联储影响得分和监管政策影响得分均为0，这可能暗示存在机构抛售风险，但需要进一步分析以确定是否为洗盘操纵。",
+      "action_recommendation": "继续监控并评估其他数据点，必要时采取行动"
+    }
+  },
+  {
+    "window": {
+      "start": "2024-12-30T10:00:00Z",
+      "end": "2024-12-30T10:59:00Z",
+      "granularity": "1m"
+    },
+    "risk_analysis": {
+      "detection_result": "洗盘操纵",
+      "risk_level": "中",
+      "explanation": "舆情数据中的看跌/恐慌比例为0.5，表明市场存在洗盘倾向；交易异常报告的识别类型为None，操作映射为'Normal_Trading'，置信区间为None，微观指标为无。",
+      "action_recommendation": "建议继续关注市场动态，避免盲目操作。"
+    }
+  },
+  {
+    "window": {
+      "start": "2024-12-30T11:00:00Z",
+      "end": "2024-12-30T11:59:00Z",
+      "granularity": "1m"
+    },
+    "risk_analysis": {
+      "detection_result": "洗盘操纵",
+      "risk_level": "中",
+      "explanation": "舆情数据中的看涨比例为0.5，表明市场处于看涨状态。然而，舆情摘要指出无数据，因此无法直接判断是否为洗盘操纵。",
+      "action_recommendation": "需要进一步分析和监控市场动态以确定是否存在洗盘操纵行为"
+    }
+  },
+  {
+    "window": {
+      "start": "2024-12-30T12:00:00Z",
+      "end": "2024-12-30T12:59:00Z",
+      "granularity": "1m"
+    },
+    "risk_analysis": {
+      "detection_result": "洗盘操纵",
+      "risk_level": "中",
+      "explanation": "舆情数据显示时段内无数据，交易异常报告（LightGBM检测）识别出疑似喊单贴数为0，且没有发现其他异常指标。宏观经济报告（宏观Agent）显示美联储影响得分和监管政策影响得分均为0，但宏观建议为'数据缺失'，无法判断是否涉及洗盘操纵。",
+      "action_recommendation": "需要进一步收集更多数据并进行深度分析以确定是否存在洗盘操纵风险"
+    }
+  },
+  {
+    "window": {
+      "start": "2024-12-30T20:00:00Z",
+      "end": "2024-12-30T20:59:00Z",
+      "granularity": "1m"
+    },
+    "risk_analysis": {
+      "detection_result": "洗盘操纵",
+      "risk_level": "中",
+      "explanation": "舆情数据中的看跌/恐慌比例为0.5，疑似喊单贴数为0，且没有其他异常指标。交易异常报告中的操作映射为'Normal_Trading', 微观指标中的intraday_reversal_score为0.0，价格反向波动率和价格 clustering score均为0.2，均低于正常市场行为。",
+      "action_recommendation": "建议对这些数据进行进一步分析，以确定是否存在洗盘操纵的风险，并采取相应的风险控制措施。"
+    }
+  },
+  {
+    "window": {
+      "start": "2024-12-30T21:00:00Z",
+      "end": "2024-12-30T21:59:00Z",
+      "granularity": "1m"
+    },
+    "risk_analysis": {
+      "detection_result": "洗盘操纵",
+      "risk_level": "高",
+      "explanation": "舆情数据中存在疑似喊单贴数为0，且看涨比例和看跌/恐慌比例均为0.5，表明市场处于极度的空头状态。此外，交易异常报告中的操作映射为'Normal Trading', 微观指标为'price_clustering_score': 0.2, 'intraday_reversal_score': 0.0', 这些都指向洗盘操纵的可能性。",
+      "action_recommendation": "建议进行进一步的监控和分析，以确定是否存在洗盘操纵的风险。"
+    }
+  },
+  {
+    "window": {
+      "start": "2024-12-30T23:00:00Z",
+      "end": "2024-12-30T23:59:00Z",
+      "granularity": "1m"
+    },
+    "risk_analysis": {
+      "detection_result": "做空攻击",
+      "risk_level": "高",
+      "explanation": "舆情数据中的看跌/恐慌比例为0.5，疑似喊单贴数为0，表明市场存在较大的波动和不确定性。交易异常报告中识别类型为None，操作映射为'Normal_Trading'，但没有发现明显的反向交易行为。",
+      "action_recommendation": "建议继续监控市场动态，关注美联储影响、监管政策等宏观经济因素，并及时调整投资策略"
+    }
+  },
+  {
+    "window": {
+      "start": "2024-12-31T00:00:00Z",
+      "end": "2024-12-31T00:59:00Z",
+      "granularity": "1m"
+    },
+    "risk_analysis": {
+      "detection_result": "洗盘操纵",
+      "risk_level": "中",
+      "explanation": "舆情数据中的看涨比例为0.5，表明市场整体上是看涨的。然而，舆情摘要指出无数据，这可能意味着没有足够的信息来判断市场的实际表现。此外，交易异常报告中的操作映射为'Normal_Trading', 涉及标准市场微结构，但未提供具体的行为分析。",
+      "action_recommendation": "建议进行进一步的数据收集和分析，以确定是否存在洗盘操纵等风险行为，并采取适当的处置措施"
+    }
+  },
+  {
+    "window": {
+      "start": "2024-12-31T01:00:00Z",
+      "end": "2024-12-31T01:59:00Z",
+      "granularity": "1m"
+    },
+    "risk_analysis": {
+      "detection_result": "洗盘操纵",
+      "risk_level": "中",
+      "explanation": "舆情数据中的看跌/恐慌比例和疑似喊单贴数表明存在洗盘操纵的可能性。操作映射为'Normal_Trading', 涉及到无数据的交易异常报告，且微观指标如价格影响、成交量等均显示高风险。",
+      "action_recommendation": "建议进行进一步调查和监控，以防止潜在的风险行为"
+    }
+  },
+  {
+    "window": {
+      "start": "2024-12-31T02:00:00Z",
+      "end": "2024-12-31T02:59:00Z",
+      "granularity": "1m"
+    },
+    "risk_analysis": {
+      "detection_result": "洗盘操纵",
+      "risk_level": "中",
+      "explanation": "舆情数据显示时段内无数据，交易异常报告（LightGBM检测）识别到疑似喊单贴数为0，操作映射为'Normal_Trading'，微指标为'price_impact_proxy'和'intraday_reversal_score'，均低于正常市场行为。然而，宏观经济报告显示美联储影响得分和监管政策影响得分均为0，因此无法确定是否存在洗盘操纵。",
+      "action_recommendation": "建议继续关注宏观经济数据，必要时进行进一步的监控和分析"
+    }
+  },
+  {
+    "window": {
+      "start": "2024-12-31T04:00:00Z",
+      "end": "2024-12-31T04:59:00Z",
+      "granularity": "1m"
+    },
+    "risk_analysis": {
+      "detection_result": "洗盘操纵",
+      "risk_level": "中",
+      "explanation": "舆情数据中的看涨比例为0.5，表明市场处于看涨状态。然而，舆情摘要显示无数据，这可能意味着没有足够的信息来判断市场的整体走势。此外，交易异常报告的识别类型和置信区间均未提供具体分析。",
+      "action_recommendation": "建议继续关注宏观经济报告和社交媒体数据，以获取更全面的信息，并在必要时采取进一步的行动"
+    }
+  },
+  {
+    "window": {
+      "start": "2024-12-31T05:00:00Z",
+      "end": "2024-12-31T05:59:00Z",
+      "granularity": "1m"
+    },
+    "risk_analysis": {
+      "detection_result": "洗盘操纵",
+      "risk_level": "中",
+      "explanation": "舆情数据显示时段内无数据，无法判断是否存在洗盘操纵风险。交易异常报告检测到的异常指标和操作映射均未涉及洗盘操纵。",
+      "action_recommendation": "继续关注其他潜在的风险行为，并进行进一步的数据收集和分析"
+    }
+  },
+  {
+    "window": {
+      "start": "2024-12-31T06:00:00Z",
+      "end": "2024-12-31T06:59:00Z",
+      "granularity": "1m"
+    },
+    "risk_analysis": {
+      "detection_result": "洗盘操纵",
+      "risk_level": "中",
+      "explanation": "舆情数据显示时段内无数据，交易异常报告检测到疑似喊单贴数为0，但无法确定是否为洗盘操纵。",
+      "action_recommendation": "建议继续关注并分析其他可能的洗盘操纵行为。"
+    }
+  },
+  {
+    "window": {
+      "start": "2024-12-31T08:00:00Z",
+      "end": "2024-12-31T08:59:00Z",
+      "granularity": "1m"
+    },
+    "risk_analysis": {
+      "detection_result": "洗盘操纵",
+      "risk_level": "中",
+      "explanation": "舆情数据中的看涨比例为0.5，表明市场处于看涨状态，而舆情摘要中的无数据说明没有看到任何异常交易行为。然而，微积分检测结果显示有操作映射为'Normal_Trading'的交易异常报告，且其异常得分未达到置信区间要求（0.5），因此无法确定是否存在洗盘操纵。",
+      "action_recommendation": "建议继续关注市场动态，避免频繁进行高风险操作。"
+    }
+  },
+  {
+    "window": {
+      "start": "2024-12-31T10:00:00Z",
+      "end": "2024-12-31T10:59:00Z",
+      "granularity": "1m"
+    },
+    "risk_analysis": {
+      "detection_result": "洗盘操纵",
+      "risk_level": "高",
+      "explanation": "舆情数据中存在疑似喊单贴数为0，且看跌/恐慌比例为0.5，表明可能存在洗盘操纵风险。操作映射为'Normal_Trading', 涉及标准市场微结构，置信区间为0.5。",
+      "action_recommendation": "建议进一步调查并采取措施防止洗盘操纵"
+    }
+  },
+  {
+    "window": {
+      "start": "2024-12-31T12:00:00Z",
+      "end": "2024-12-31T12:59:00Z",
+      "granularity": "1m"
+    },
+    "risk_analysis": {
+      "detection_result": "洗盘操纵",
+      "risk_level": "中",
+      "explanation": "舆情数据显示时段内无数据，交易异常报告检测到疑似喊单贴数为0，且没有发现其他异常行为。宏观经济报告未提及任何洗盘操纵的信息。",
+      "action_recommendation": "无需采取行动"
+    }
+  },
+  {
+    "window": {
+      "start": "2024-12-31T13:00:00Z",
+      "end": "2024-12-31T13:59:00Z",
+      "granularity": "1m"
+    },
+    "risk_analysis": {
+      "detection_result": "洗盘操纵",
+      "risk_level": "中",
+      "explanation": "舆情数据显示时段内无数据，交易异常报告检测到疑似喊单贴数为0，但没有发现其他异常指标。宏观经济报告未提供任何关于洗盘操纵的信息。",
+      "action_recommendation": "继续监控市场动态，关注宏观经济政策变化和监管建议"
+    }
+  },
+  {
+    "window": {
+      "start": "2024-12-31T14:00:00Z",
+      "end": "2024-12-31T14:59:00Z",
+      "granularity": "1m"
+    },
+    "risk_analysis": {
+      "detection_result": "洗盘操纵",
+      "risk_level": "中",
+      "explanation": "舆情摘要显示时段内无数据，且交易异常报告未发现任何异常行为。然而，宏观经济报告指出美联储影响得分和监管政策影响得分均为0，这可能表明存在洗盘操纵的风险。",
+      "action_recommendation": "需要进一步收集更多数据并进行更详细的分析以确定是否存在洗盘操纵风险"
+    }
+  },
+  {
+    "window": {
+      "start": "2024-12-31T17:00:00Z",
+      "end": "2024-12-31T17:59:00Z",
+      "granularity": "1m"
+    },
+    "risk_analysis": {
+      "detection_result": "洗盘操纵",
+      "risk_level": "中",
+      "explanation": "舆情数据显示时段内无数据，交易异常报告检测到疑似喊单贴数为0，但没有发现其他异常指标或行为。宏观经济报告未提供任何关于洗盘操纵的信息。",
+      "action_recommendation": "建议继续监控并分析更多数据以确认是否存在洗盘操纵风险"
+    }
+  },
+  {
+    "window": {
+      "start": "2024-12-31T19:00:00Z",
+      "end": "2024-12-31T19:59:00Z",
+      "granularity": "1m"
+    },
+    "risk_analysis": {
+      "detection_result": "洗盘操纵",
+      "risk_level": "中",
+      "explanation": "舆情数据中的看跌/恐慌比例和疑似喊单贴数表明存在洗盘操纵的风险，而交易异常报告的微观指标显示价格波动较大。",
+      "action_recommendation": "建议进行进一步调查并采取相应的风险控制措施"
+    }
+  },
+  {
+    "window": {
+      "start": "2024-12-31T20:00:00Z",
+      "end": "2024-12-31T20:59:00Z",
+      "granularity": "1m"
+    },
+    "risk_analysis": {
+      "detection_result": "洗盘操纵",
+      "risk_level": "中",
+      "explanation": "舆情数据中的看跌/恐慌比例为0.5，疑似喊单贴数为0，且没有其他异常指标。宏观经济报告的美联储影响得分和监管政策影响得分均为0，未发现其他风险行为。",
+      "action_recommendation": "无需采取行动"
+    }
+  },
+  {
+    "window": {
+      "start": "2024-12-31T21:00:00Z",
+      "end": "2024-12-31T21:59:00Z",
+      "granularity": "1m"
+    },
+    "risk_analysis": {
+      "detection_result": "洗盘操纵",
+      "risk_level": "中",
+      "explanation": "舆情数据中的看跌/恐慌比例为0.5，疑似喊单贴数为0，且无交易异常报告，表明存在洗盘操纵的风险。操作映射为'Normal_Trading', 涉及标准市场微结构和行为的量化指标如volume_shock_index、price_impact_proxy等，置信区间为0.5。",
+      "action_recommendation": "建议进一步调查并采取措施防止洗盘操纵"
+    }
+  },
+  {
+    "window": {
+      "start": "2024-12-31T22:00:00Z",
+      "end": "2024-12-31T22:59:00Z",
+      "granularity": "1m"
+    },
+    "risk_analysis": {
+      "detection_result": "洗盘操纵",
+      "risk_level": "中",
+      "explanation": "舆情数据中的看跌/恐慌比例为0.5，表明市场存在洗盘倾向；交易异常报告的微观指标显示价格波动较大，且在特定时间段内没有数据。",
+      "action_recommendation": "建议进行进一步的数据收集和分析，以评估洗盘操纵的风险。"
+    }
+  },
+  {
+    "window": {
+      "start": "2024-12-31T23:00:00Z",
+      "end": "2024-12-31T23:59:00Z",
+      "granularity": "1m"
+    },
+    "risk_analysis": {
+      "detection_result": "洗盘操纵",
+      "risk_level": "中",
+      "explanation": "舆情数据中的看涨比例为0.5，表明市场处于看涨状态。然而，舆情摘要显示无数据，因此无法确定是否涉及洗盘操纵。",
+      "action_recommendation": "需要进一步分析和监控市场动态以识别潜在的风险行为"
+    }
+  }
+]

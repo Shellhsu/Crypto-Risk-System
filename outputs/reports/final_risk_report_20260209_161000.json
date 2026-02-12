@@ -1,0 +1,41 @@
+[
+  {
+    "window": {
+      "start": "2024-12-29T14:00:00Z",
+      "end": "2024-12-29T14:59:00Z",
+      "granularity": "1m"
+    },
+    "risk_analysis": {
+      "detection_result": "洗盘操纵",
+      "risk_level": "中",
+      "explanation": "舆情数据显示时段内无数据，交易异常报告发现操作上建议保守，关注支撑位。宏观经济报告表明市场情绪偏向悲观，操作上建议谨慎。综合分析，存在洗盘操纵的风险。",
+      "action_recommendation": "继续监控并调整策略"
+    }
+  },
+  {
+    "window": {
+      "start": "2024-12-29T05:00:00Z",
+      "end": "2024-12-29T05:59:00Z",
+      "granularity": "1m"
+    },
+    "risk_analysis": {
+      "detection_result": "洗盘操纵",
+      "risk_level": "中",
+      "explanation": "舆情数据显示时段内无数据，交易异常报告未发现任何异常行为；宏观经济报告显示美联储影响和监管政策均较低，操作上建议保守，关注支撑位。",
+      "action_recommendation": "继续监控并调整策略"
+    }
+  },
+  {
+    "window": {
+      "start": "2024-12-31T05:00:00Z",
+      "end": "2024-12-31T05:59:00Z",
+      "granularity": "1m"
+    },
+    "risk_analysis": {
+      "detection_result": "洗盘操纵",
+      "risk_level": "中",
+      "explanation": "舆情数据显示时段内无数据，交易异常报告未发现任何异常行为；宏观经济报告指出市场情绪偏向悲观，操作上建议保守，关注支撑位。",
+      "action_recommendation": "继续监控并调整策略"
+    }
+  }
+]
